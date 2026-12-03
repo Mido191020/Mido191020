@@ -1,17 +1,17 @@
-# Ahmed Tarek
+# Backend & Systems Engineering
 
-Computer Science student interested in systems programming, networking, operating systems, and backend development.
+Software engineer focused on backend development, systems programming, networking, and operating systems. I build projects that explore core concepts, from DNS packets and memory allocation to virtual-memory translation.
 
-## Selected projects
+## Selected work
 
-- [Build_DNS-_from-_scratch](https://github.com/Mido191020/Build_DNS-_from-_scratch) — C DNS wire-format client and basic UDP forwarding proxy.
-- [paging-simulator](https://github.com/Mido191020/paging-simulator) — C++ simulator for virtual address translation with an inverted page table and a small TLB.
-- [Writing-my-own-malloc](https://github.com/Mido191020/Writing-my-own-malloc) — educational fixed-arena allocator in C++.
-- [LRU-Cache](https://github.com/Mido191020/LRU-Cache) — C++ LRU cache using a hash map and linked list.
+- [DNS client and proxy](https://github.com/Mido191020/Build_DNS-_from-_scratch) — C DNS wire-format client and synchronous UDP forwarding proxy.
+- [Paging simulator](https://github.com/Mido191020/paging-simulator) — C++ virtual-memory translation simulation with an inverted page table and a four-entry LRU TLB.
+- [Custom allocator](https://github.com/Mido191020/Writing-my-own-malloc) — fixed-arena C++ allocator with alignment and overflow safeguards.
+- [LRU cache](https://github.com/Mido191020/LRU-Cache) — C++ cache built around a hash map and linked list.
 
-## Technologies
+## Technologies and tools
 
-C, C++, C#, JavaScript/Node.js, SQL, and Python; Git, Linux, SQL Server, and MongoDB.
+C, C++, C#, JavaScript/Node.js, Python, and SQL; Linux and Git.
 
 ---
 
