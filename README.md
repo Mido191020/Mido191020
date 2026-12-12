@@ -1,7 +1,7 @@
 # Ahmed Tarek (`Mido191020`)
 **Systems & Backend Software Engineer**
 
-Computer Science student at Ahram Canadian University focused on **low-level systems programming, operating systems, computer networks, and backend engineering**. I like building foundational software from scratch—memory allocators, virtual-memory simulators, raw binary network protocols, and tested backend services—to understand how systems behave under the hood.
+Computer Science graduate (**B.Sc. 2025**, Ahram Canadian University) focused on **low-level systems programming, operating systems, computer networks, and backend engineering**. I like building foundational software from scratch—memory allocators, virtual-memory simulators, raw binary network protocols, and tested backend services—to understand how systems behave under the hood.
 
 ---
 
