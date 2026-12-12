@@ -1,4 +1,5 @@
-# Backend & Systems Engineering
+# Ahmed Tarek
+**Backend & Systems Engineering**
 
 Software engineer focused on backend development, systems programming, networking, and operating systems. I build projects that explore core concepts, from DNS packets and memory allocation to virtual-memory translation.
 
@@ -15,4 +16,4 @@ C, C++, C#, JavaScript/Node.js, Python, and SQL; Linux and Git.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-tarek-a3063019b)
+[Email](mailto:midotark@icloud.com) • [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-a3063019b)
