@@ -32,5 +32,10 @@ Computer Science graduate (**B.Sc. 2025**, Ahram Canadian University) focused on
 
 ---
 
+### Open-Source Contributions
+- **`microsoft/vcpkg` (PR #49566, Merged Upstream):** Fixed SPDX license metadata for `c-ares`, updated port-version tracking, and aligned registry baseline/version files.
+
+---
+
 ### Connect
-[Portfolio](https://mido191020.github.io) • [Email](mailto:midotark@icloud.com) • [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-a3063019b)
+[Portfolio](https://mido191020.github.io) • [Email](mailto:midotark@icloud.com) • [LinkedIn](https://linkedin.com/in/ahmed-tarek-xmax)
