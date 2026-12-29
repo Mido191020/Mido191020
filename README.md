@@ -8,7 +8,6 @@ I'm a software engineer in Cairo, Egypt. I'm focusing on backend development wit
 
 I started [Bayan](https://github.com/Mido191020/bayan-v2) because Arabic text I could read in a browser often came out backwards in my terminal. I'm building it in Go to handle Arabic letters, numbers and English commands on the same line.
 
-One bug I ran into in Gemini CLI was easy to miss. A numbered list looked fine until an item wrapped. Then the end of the sentence appeared above the beginning. My [Gemini CLI proposal](https://github.com/google-gemini/gemini-cli/pull/31087) splits the text into lines before reordering each line for display. I proposed a similar approach for [PDFs in Go](https://github.com/signintech/gopdf/pull/372).
 
 ## Projects
 
