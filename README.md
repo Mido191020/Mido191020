@@ -8,7 +8,7 @@ Systems and backend engineer based in Cairo. I write **Go, C, and C++17** — mo
 
 ### Currently building
 
-- [**bayan-v2**](https://github.com/Mido191020/bayan-v2) (`Go`, `WASM`) — Pure-Go (`CGO_ENABLED=0`) Unicode 18.0.0 UAX #9 BiDi & 8-script Perso-Arabic terminal proxy, Go SDK, and WebAssembly engine so Arabic, Persian, and Urdu render properly in Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI coding CLIs.
+- [**bayan-v2**](https://github.com/Mido191020/bayan-v2) (`Go`, `WASM`) — Pure-Go (`CGO_ENABLED=0`) Unicode 18.0.0 UAX #9 BiDi & 8-script Perso-Arabic terminal proxy, Go SDK, and WebAssembly engine so Arabic, Persian, and Urdu render properly in Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI coding CLIs. ([Watch live demo](https://www.youtube.com/watch?v=YzhYHqYjnKw))
 - [**bayan**](https://github.com/Mido191020/bayan) (`Go`) & [**scoop-bayan**](https://github.com/Mido191020/scoop-bayan) — Stable Windows ConPTY RTL CLI distributed via Scoop.
 
 ### Systems & Backend
