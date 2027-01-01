@@ -1,36 +1,34 @@
-# Ahmed "Mido" Tarek
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
+  <img alt="Ahmed Mido Tarek neofetch profile" src="./assets/neofetch-dark.svg" width="100%" />
+</picture>
 
-Systems and backend engineer based in Cairo. I write **Go, C, and C++17** — mostly terminal tooling, network protocols, memory management, and backend services.
+I am Ahmed Tarek (Mido), a software engineer from Cairo working with Go, C, C++17, and Node.js. Most of my time goes into terminal tools, networking, memory management, and backend APIs.
 
-[mido191020.github.io](https://mido191020.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-xmax) · [midotark@icloud.com](mailto:midotark@icloud.com)
+[Portfolio](https://mido191020.github.io) | [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-xmax) | [Email](mailto:midotark@icloud.com)
 
----
+### What I am building
 
-### Currently building
+- [**bayan-v2**](https://github.com/Mido191020/bayan-v2) (Go, WASM): Fixes reversed and disconnected Arabic, Persian, and Urdu text in Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI CLIs. Built as a pure-Go terminal proxy, Go SDK, and WebAssembly engine. ([Watch demo](https://www.youtube.com/watch?v=YzhYHqYjnKw))
+- [**bayan**](https://github.com/Mido191020/bayan) (Go) & [**scoop-bayan**](https://github.com/Mido191020/scoop-bayan): Stable Windows ConPTY Arabic CLI installable through Scoop.
 
-- [**bayan-v2**](https://github.com/Mido191020/bayan-v2) (`Go`, `WASM`) — Pure-Go (`CGO_ENABLED=0`) Unicode 18.0.0 UAX #9 BiDi & 8-script Perso-Arabic terminal proxy, Go SDK, and WebAssembly engine so Arabic, Persian, and Urdu render properly in Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI coding CLIs. ([Watch live demo](https://www.youtube.com/watch?v=YzhYHqYjnKw))
-- [**bayan**](https://github.com/Mido191020/bayan) (`Go`) & [**scoop-bayan**](https://github.com/Mido191020/scoop-bayan) — Stable Windows ConPTY RTL CLI distributed via Scoop.
+### Selected projects
 
-### Systems & Backend
+- [**virtual-memory-mmu-sim**](https://github.com/Mido191020/virtual-memory-mmu-sim) (C++17, CMake): Modular virtual memory simulator with Inverted and Multi-Level Page Tables, LRU TLB, frame eviction, and 22 unit tests.
+- [**Build_DNS-_from-_scratch**](https://github.com/Mido191020/Build_DNS-_from-_scratch) (C11): Raw UDP DNS client and forwarding proxy that builds and parses RFC 1035 binary packets from scratch.
+- [**Writing-my-own-malloc**](https://github.com/Mido191020/Writing-my-own-malloc) (C++17): Thread-safe custom heap allocator with aligned memory, block splitting, and free-chunk coalescing.
+- [**LRU-Cache**](https://github.com/Mido191020/LRU-Cache) (C++17): Generic O(1) LRU cache combining `std::unordered_map` with a sentinel doubly linked list.
+- [**URL-Shortener**](https://github.com/Mido191020/URL-Shortener) (Node.js, Express, MongoDB): URL shortener with collision-checked random IDs, strict `http/https` validation, and safe redirects.
 
-- [**Build_DNS-_from-_scratch**](https://github.com/Mido191020/Build_DNS-_from-_scratch) (`C11`) — Raw UDP DNS client (POSIX / WinSock) and forwarding proxy implementing RFC 1035 wire-format encoding, reply validation, and A-record parsing.
-- [**Writing-my-own-malloc**](https://github.com/Mido191020/Writing-my-own-malloc) (`C++17`) — Thread-safe custom heap allocator over an aligned static arena with first-fit splitting, adjacent coalescing, and ASan/UBSan CI.
-- [**virtual-memory-mmu-sim**](https://github.com/Mido191020/virtual-memory-mmu-sim) (`C++17`, `CMake`) — Modular virtual-memory MMU engine implementing Inverted & Multi-Level Page Tables, LRU TLB, frame eviction, and 22 unit tests under ASan/UBSan CI.
-- [**LRU-Cache**](https://github.com/Mido191020/LRU-Cache) (`C++17`) — Generic `O(1)` LRU cache pairing `std::unordered_map` with a sentinel doubly linked list, verified under ASan/UBSan.
-- [**URL-Shortener**](https://github.com/Mido191020/URL-Shortener) (`Node.js`, `Express`, `MongoDB`) — URL shortener with collision-checked random IDs, strict `http/https` validation, and Host-header-safe redirects.
+### Open source
 
-### Open Source
+- [**Microsoft vcpkg #49566**](https://github.com/microsoft/vcpkg/pull/49566): Fixed `c-ares` license metadata to MIT and updated registry baseline files.
+- [**Feynman #5**](https://github.com/steveyeow/Feynman/pull/5): Fixed mixed Arabic and English chat rendering and Markdown link parsing.
+- [**OpenDive #3**](https://github.com/Alezander9/OpenDive/pull/3): Proposed custom OpenAI-compatible server support (credited as co-author).
 
-- [**Microsoft vcpkg #49566**](https://github.com/microsoft/vcpkg/pull/49566) — Corrected `c-ares` SPDX license metadata to MIT and updated registry baseline/version files.
-- [**Feynman #5**](https://github.com/steveyeow/Feynman/pull/5) — Fixed mixed Arabic/English BiDi chat rendering and Markdown link parsing.
-- [**OpenDive #3**](https://github.com/Alezander9/OpenDive/pull/3) — Proposed custom OpenAI-compatible server support (credited as co-author).
-
-### Stack
-
-- **Languages:** Go, C, C++17, JavaScript/TypeScript, C#, SQL
-- **Systems:** ConPTY/PTY, Unicode BiDi (UAX #9), POSIX/WinSock sockets, RFC 1035, virtual memory, allocators
-- **Backend & Tooling:** Node.js, Express, PostgreSQL, MongoDB, GitHub Actions, Make/CMake, ASan/UBSan, GDB, Linux
-
----
-
-<sub>B.Sc. Computer Science, Ahram Canadian University (2025) · Software Engineer Intern, Raya Holding (2023)</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
