@@ -1,55 +1,36 @@
-<p align="center">
-  <a href="https://mido191020.github.io">
-    <img src="./assets/hero-terminal.svg" alt="Ahmed Mido Tarek — Systems &amp; Backend Engineer" width="100%" />
-  </a>
-</p>
+# Ahmed "Mido" Tarek
 
-<p align="center">
-  <a href="https://mido191020.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-mido191020.github.io-5CE0D6?style=for-the-badge&logo=astro&logoColor=0b1017" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-tarek-xmax">
-    <img src="https://img.shields.io/badge/LinkedIn-ahmed--tarek--xmax-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:midotark@icloud.com">
-    <img src="https://img.shields.io/badge/Email-midotark%40icloud.com-72F5B0?style=for-the-badge&logo=maildotru&logoColor=0b1017" alt="Email" />
-  </a>
-</p>
+Systems and backend engineer based in Cairo. I write **Go, C, and C++17** — mostly terminal tooling, network protocols, memory management, and backend services.
+
+[mido191020.github.io](https://mido191020.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-xmax) · [midotark@icloud.com](mailto:midotark@icloud.com)
 
 ---
 
-### Flagship Project
+### Currently building
 
-> **[`bayan-v2`](https://github.com/Mido191020/bayan-v2)** — Pure-Go (`CGO_ENABLED=0`) **Unicode 18.0.0 UAX #9 BiDi** & 8-script Perso-Arabic terminal proxy, Go SDK, and WebAssembly engine fixing reversed/disconnected RTL text across Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI coding CLIs.  
-> Also ships as a stable Windows ConPTY CLI ([`bayan`](https://github.com/Mido191020/bayan)) via the official [Scoop bucket](https://github.com/Mido191020/scoop-bayan).
+- [**bayan-v2**](https://github.com/Mido191020/bayan-v2) (`Go`, `WASM`) — Pure-Go (`CGO_ENABLED=0`) Unicode 18.0.0 UAX #9 BiDi & 8-script Perso-Arabic terminal proxy, Go SDK, and WebAssembly engine so Arabic, Persian, and Urdu render properly in Windows Terminal, PowerShell, VS Code, macOS, Linux, and AI coding CLIs.
+- [**bayan**](https://github.com/Mido191020/bayan) (`Go`) & [**scoop-bayan**](https://github.com/Mido191020/scoop-bayan) — Stable Windows ConPTY RTL CLI distributed via Scoop.
 
-<p align="center">
-  <img src="./assets/systems-stack.svg" alt="First-Principles Engineering Stack" width="100%" />
-</p>
+### Systems & Backend
 
----
+- [**Build_DNS-_from-_scratch**](https://github.com/Mido191020/Build_DNS-_from-_scratch) (`C11`) — Raw UDP DNS client (POSIX / WinSock) and forwarding proxy implementing RFC 1035 wire-format encoding, reply validation, and A-record parsing.
+- [**Writing-my-own-malloc**](https://github.com/Mido191020/Writing-my-own-malloc) (`C++17`) — Thread-safe custom heap allocator over an aligned static arena with first-fit splitting, adjacent coalescing, and ASan/UBSan CI.
+- [**paging-simulator**](https://github.com/Mido191020/paging-simulator) (`C++17`) — Virtual-memory MMU simulator with a 4-entry LRU TLB, hash-chained inverted page table, and step-by-step translation visualizer.
+- [**LRU-Cache**](https://github.com/Mido191020/LRU-Cache) (`C++17`) — Generic `O(1)` LRU cache pairing `std::unordered_map` with a sentinel doubly linked list, verified under ASan/UBSan.
+- [**URL-Shortener**](https://github.com/Mido191020/URL-Shortener) (`Node.js`, `Express`, `MongoDB`) — URL shortener with collision-checked random IDs, strict `http/https` validation, and Host-header-safe redirects.
 
-### Featured Systems & Backend Repositories
+### Open Source
 
-| Repository | Stack | Engineering Focus | CI / Verification |
-| :--- | :--- | :--- | :--- |
-| [**`bayan-v2`**](https://github.com/Mido191020/bayan-v2) | `Go` · `WASM` | Unicode 18.0.0 UAX #9 BiDi & 8-script Perso-Arabic terminal proxy + Go SDK | [![CI](https://github.com/Mido191020/bayan-v2/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/bayan-v2/actions/workflows/ci.yml) |
-| [**`Build_DNS-_from-_scratch`**](https://github.com/Mido191020/Build_DNS-_from-_scratch) | `C11` · `UDP` | RFC 1035 binary wire-format encoder/parser, POSIX/WinSock client & UDP forwarding proxy | [![CI](https://github.com/Mido191020/Build_DNS-_from-_scratch/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/Build_DNS-_from-_scratch/actions/workflows/ci.yml) |
-| [**`Writing-my-own-malloc`**](https://github.com/Mido191020/Writing-my-own-malloc) | `C++17` | Thread-safe custom heap allocator with `max_align_t` alignment, splitting & coalescing | [![CI](https://github.com/Mido191020/Writing-my-own-malloc/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/Writing-my-own-malloc/actions/workflows/ci.yml) |
-| [**`paging-simulator`**](https://github.com/Mido191020/paging-simulator) | `C++17` | Virtual-memory MMU simulator with 4-entry LRU TLB & hash-chained inverted page table | [![CI](https://github.com/Mido191020/paging-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/paging-simulator/actions/workflows/ci.yml) |
-| [**`LRU-Cache`**](https://github.com/Mido191020/LRU-Cache) | `C++17` | Generic `O(1)` templated LRU cache (`unordered_map` + sentinel doubly linked list) | [![CI](https://github.com/Mido191020/LRU-Cache/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/LRU-Cache/actions/workflows/ci.yml) |
-| [**`URL-Shortener`**](https://github.com/Mido191020/URL-Shortener) | `Node.js` · `Express` | Collision-checked short codes, strict `http/https` validation & Host-header-safe redirects | [![CI](https://github.com/Mido191020/URL-Shortener/actions/workflows/ci.yml/badge.svg)](https://github.com/Mido191020/URL-Shortener/actions/workflows/ci.yml) |
+- [**Microsoft vcpkg #49566**](https://github.com/microsoft/vcpkg/pull/49566) — Corrected `c-ares` SPDX license metadata to MIT and updated registry baseline/version files.
+- [**Feynman #5**](https://github.com/steveyeow/Feynman/pull/5) — Fixed mixed Arabic/English BiDi chat rendering and Markdown link parsing.
+- [**OpenDive #3**](https://github.com/Alezander9/OpenDive/pull/3) — Proposed custom OpenAI-compatible server support (credited as co-author).
 
----
+### Stack
 
-### Open Source Contributions
-
-- [**Microsoft `vcpkg`**](https://github.com/microsoft/vcpkg/pull/49566) — Fixed `c-ares` SPDX license metadata to MIT and updated registry baseline/version files.
-- [**`Feynman`**](https://github.com/steveyeow/Feynman/pull/5) — Fixed Arabic/English mixed-direction (BiDi) chat rendering and Markdown link parsing.
-- [**`OpenDive`**](https://github.com/Alezander9/OpenDive/pull/3) — Proposed custom OpenAI-compatible server support (credited as co-author).
+- **Languages:** Go, C, C++17, JavaScript/TypeScript, C#, SQL
+- **Systems:** ConPTY/PTY, Unicode BiDi (UAX #9), POSIX/WinSock sockets, RFC 1035, virtual memory, allocators
+- **Backend & Tooling:** Node.js, Express, PostgreSQL, MongoDB, GitHub Actions, Make/CMake, ASan/UBSan, GDB, Linux
 
 ---
 
-<p align="center">
-  <sub>Cairo, Egypt · B.Sc. Computer Science, Ahram Canadian University (2025) · Software Engineer Intern @ Raya Holding (2023)</sub>
-</p>
+<sub>B.Sc. Computer Science, Ahram Canadian University (2025) · Software Engineer Intern, Raya Holding (2023)</sub>
