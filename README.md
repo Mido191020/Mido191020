@@ -15,7 +15,7 @@ Systems and backend engineer based in Cairo. I write **Go, C, and C++17** — mo
 
 - [**Build_DNS-_from-_scratch**](https://github.com/Mido191020/Build_DNS-_from-_scratch) (`C11`) — Raw UDP DNS client (POSIX / WinSock) and forwarding proxy implementing RFC 1035 wire-format encoding, reply validation, and A-record parsing.
 - [**Writing-my-own-malloc**](https://github.com/Mido191020/Writing-my-own-malloc) (`C++17`) — Thread-safe custom heap allocator over an aligned static arena with first-fit splitting, adjacent coalescing, and ASan/UBSan CI.
-- [**paging-simulator**](https://github.com/Mido191020/paging-simulator) (`C++17`) — Virtual-memory MMU simulator with a 4-entry LRU TLB, hash-chained inverted page table, and step-by-step translation visualizer.
+- [**virtual-memory-mmu-sim**](https://github.com/Mido191020/virtual-memory-mmu-sim) (`C++17`, `CMake`) — Modular virtual-memory MMU engine implementing Inverted & Multi-Level Page Tables, LRU TLB, frame eviction, and 22 unit tests under ASan/UBSan CI.
 - [**LRU-Cache**](https://github.com/Mido191020/LRU-Cache) (`C++17`) — Generic `O(1)` LRU cache pairing `std::unordered_map` with a sentinel doubly linked list, verified under ASan/UBSan.
 - [**URL-Shortener**](https://github.com/Mido191020/URL-Shortener) (`Node.js`, `Express`, `MongoDB`) — URL shortener with collision-checked random IDs, strict `http/https` validation, and Host-header-safe redirects.
 
