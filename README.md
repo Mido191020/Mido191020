@@ -1,12 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
-  <img alt="Ahmed Mido Tarek neofetch profile" src="./assets/neofetch-dark.svg" width="100%" />
-</picture>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Mido Tarek pixel cat banner" />
+</p>
+
+<p align="center">
+  <a href="https://mido191020.github.io">Portfolio</a> |
+  <a href="https://www.linkedin.com/in/ahmed-tarek-xmax">LinkedIn</a> |
+  <a href="mailto:midotark@icloud.com">Email</a>
+</p>
+
+<p align="center">
+  <img src="./assets/status.svg" width="100%" alt="Mido status card" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 I am Ahmed Tarek (Mido), a software engineer from Cairo working with Go, C, C++17, and Node.js. Most of my time goes into terminal tools, networking, memory management, and backend APIs.
-
-[Portfolio](https://mido191020.github.io) | [LinkedIn](https://www.linkedin.com/in/ahmed-tarek-xmax) | [Email](mailto:midotark@icloud.com)
 
 ### What I am building
 
@@ -27,8 +37,16 @@ I am Ahmed Tarek (Mido), a software engineer from Cairo working with Go, C, C++1
 - [**Feynman #5**](https://github.com/steveyeow/Feynman/pull/5): Fixed mixed Arabic and English chat rendering and Markdown link parsing.
 - [**OpenDive #3**](https://github.com/Alezander9/OpenDive/pull/3): Proposed custom OpenAI-compatible server support (credited as co-author).
 
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Mido191020/Mido191020/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
